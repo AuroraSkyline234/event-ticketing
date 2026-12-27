@@ -1,0 +1,26 @@
+{
+  "_id": 301,
+  "title": "Summer Rock Night",
+  "startsAt": "2027-06-15T19:00:00+05:00",
+  "venue": {
+    "id": 101,
+    "name": "Saryarka Hall",
+    "city": "Astana"
+  },
+  "ticketTiers": [
+    {
+      "tierId": 1,
+      "name": "Standard",
+      "price": 10000,
+      "limit": 1000,
+      "available": 800
+    },
+    {
+      "tierId": 2,
+      "name": "VIP",
+      "price": 25000,
+      "limit": 200,
+      "available": 118
+    }
+  ]
+}
